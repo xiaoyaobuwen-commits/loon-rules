@@ -1,8 +1,8 @@
 # NAME: My-Microsoft
-# 合并来源：blackmatrix7/ios_rule_script Microsoft.list（671 条）+ 自用认证/企业应用
+# 合并来源：blackmatrix7 Microsoft.list + OneDrive.list + 自用认证/企业应用
 # 引用：policy=DIRECT
 # 注意：静态快照，上游更新后需重新合并
-# 合并日期：2026-12-10 · 上游共 671 条 · 合并后 689 条
+# 合并日期：2026-12-10 · Microsoft 671 + OneDrive 16 + 自用 24 · 合并后 695 条
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,21vbc.com
@@ -692,3 +692,9 @@ DOMAIN,account.live.com
 DOMAIN,login.windows.net
 DOMAIN-SUFFIX,wns.windows.com
 DOMAIN-SUFFIX,notify.windows.com
+DOMAIN-SUFFIX,oneclient.sfx.ms
+DOMAIN-SUFFIX,onedrive.live.com
+DOMAIN-SUFFIX,photos.live.com
+DOMAIN-SUFFIX,skydrive.wns.windows.com
+DOMAIN-SUFFIX,storage.live.com
+DOMAIN-SUFFIX,storage.msn.com
