@@ -1,0 +1,6 @@
+# NAME: muse
+# Meta Muse（2026-09 上线）· 引用时 policy=美国时延优选
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN,ar-genai.graph.meta.com
+DOMAIN,imagine.meta.com
