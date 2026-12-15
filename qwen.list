@@ -1,0 +1,18 @@
+# Name: qwen-direct
+# 通义千问（Qwen）· 引用时 policy=DIRECT
+# 主体域名
+DOMAIN-SUFFIX,tongyi.aliyun.com
+DOMAIN-SUFFIX,tongyi.com
+DOMAIN-SUFFIX,qianwen.com
+# 国际版 / 网页版
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
+# API（DashScope）
+DOMAIN-SUFFIX,dashscope.aliyuncs.com
+DOMAIN-SUFFIX,dashscope-intl.aliyuncs.com
+# 阿里系通用依赖（登录 / 风控 / 静态资源）
+DOMAIN-SUFFIX,aliyuncs.com
+DOMAIN-SUFFIX,aliyun.com
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,mmstat.com
+DOMAIN-SUFFIX,tbcdn.cn
