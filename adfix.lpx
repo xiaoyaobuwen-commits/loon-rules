@@ -11,7 +11,7 @@ URL-REGEX, "^https?:\/\/(discardrp|startup)\.umetrip\.com\/gateway\/api\/umetrip
 [Rewrite]
 request if ${url} ~= /^https:\/\/amap-aos-info-nogw\.amap\.com\/ws\/aos\/alimama\/splash_screen_rt/i then reject(404)
 request if ${url} ~= /^https?:\/\/api2\.yaduo\.com\/atourlife\/activity\/appLaunch/i then reject_dict(200)
-request if ${url} ~= /^https?:\/\/api\.mcd\.cn\/bff\/portal\/home\/splash/i then reject(200)
+request if ${url} ~= /^https?:\/\/api2?\.mcd\.cn\/bff\/portal\/home\/splash/i then reject(200)
 request if ${url} ~= /^https:\/\/oss\.umetrip\.com\/fs\/advert\/polite/i then reject_dict(200)
 
 [MitM]
