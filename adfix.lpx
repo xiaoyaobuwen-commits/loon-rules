@@ -15,4 +15,4 @@ request if ${url} ~= /^https?:\/\/api\.mcd\.cn\/bff\/portal\/home\/splash/i then
 request if ${url} ~= /^https:\/\/oss\.umetrip\.com\/fs\/advert\/polite/i then reject_dict(200)
 
 [MitM]
-hostname = amap-aos-info-nogw.amap.com, api.mcd.cn, api2.yaduo.com, oss.umetrip.com
+hostname = amap-aos-info-nogw.amap.com, api.mcd.cn, api2.mcd.cn, api2.yaduo.com, oss.umetrip.com
