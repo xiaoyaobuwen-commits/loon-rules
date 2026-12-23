@@ -1,9 +1,9 @@
 #!name=自用补丁·开屏广告
-#!desc=高德实时开屏、航旅纵横 https 启动接口与 oss 开屏素材、亚朵开屏拦截（2026-12-22 补丁）
+#!desc=高德实时开屏、航旅纵横 https 启动接口与 oss 开屏素材、亚朵开屏、麦当劳开屏拦截（2026-12-23 补丁）
 #!author=xiaoyaobuwen
 #!tag=去广告
 #!loon_version=3.5.5(1032)
-#!date=2026-12-22
+#!date=2026-12-23
 
 [Rule]
 URL-REGEX, "^https?:\/\/(discardrp|startup)\.umetrip\.com\/gateway\/api\/umetrip\/native", REJECT
@@ -11,7 +11,8 @@ URL-REGEX, "^https?:\/\/(discardrp|startup)\.umetrip\.com\/gateway\/api\/umetrip
 [Rewrite]
 request if ${url} ~= /^https:\/\/amap-aos-info-nogw\.amap\.com\/ws\/aos\/alimama\/splash_screen_rt/i then reject(404)
 request if ${url} ~= /^https?:\/\/api2\.yaduo\.com\/atourlife\/activity\/appLaunch/i then reject_dict(200)
+request if ${url} ~= /^https?:\/\/api\.mcd\.cn\/bff\/portal\/home\/splash/i then reject(200)
 request if ${url} ~= /^https:\/\/oss\.umetrip\.com\/fs\/advert\/polite/i then reject_dict(200)
 
 [MitM]
-hostname = amap-aos-info-nogw.amap.com, api2.yaduo.com, oss.umetrip.com
+hostname = amap-aos-info-nogw.amap.com, api.mcd.cn, api2.yaduo.com, oss.umetrip.com
